@@ -1,0 +1,112 @@
+.features-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  align-items: center;
+  justify-content: center;
+  padding: 80px 10%;
+  gap: 8%;
+  box-sizing: border-box;
+}
+
+.features-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  max-width: 45%;
+  height: 100%;
+}
+
+.features-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 2rem;
+  margin-top: 5vh;
+  text-transform: uppercase;
+}
+
+.features-title .highlight {
+  color: var(--accent-cyan);
+}
+
+.bin-image-container {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+.bin-image-container img {
+  max-height: 60vh;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.8));
+}
+
+.features-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 45%;
+}
+
+.feature-box {
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  padding: 30px;
+  position: relative;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+.feature-box:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Corner bracket elements resembling tech aesthetic */
+.corner {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  border: 2px solid transparent;
+}
+
+.corner-tl { top: -2px; left: -2px; border-top-color: #fff; border-left-color: #fff; }
+.corner-tr { top: -2px; right: -2px; border-top-color: #fff; border-right-color: #fff; }
+.corner-bl { bottom: -2px; left: -2px; border-bottom-color: #fff; border-left-color: #fff; }
+.corner-br { bottom: -2px; right: -2px; border-bottom-color: #fff; border-right-color: #fff; }
+
+.feature-heading {
+  font-family: 'Inter', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.feature-subheading {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.feature-description {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.6;
+}
